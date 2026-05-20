@@ -1,0 +1,17 @@
+streamlit
+streamlit-webrtc
+ultralytics
+opencv-python
+pillow
+torch
+torchvision
+open_clip_torch
+ftfy
+regex
+tqdm
+av
+pandas
+numpy
+matplotlib
+pyyaml
+imageio-ffmpeg
